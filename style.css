@@ -1,0 +1,287 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFEFA;
+}
+
+/* common class */
+.btn {
+    background: #872BFF;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 11px 31px 0 #8C8C8C;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.container {
+    width: 87.5%;
+    margin: 0 auto;
+}
+
+.seconderi {
+    background: white;
+    color: black;
+    border: 2px solid #872BFF;
+}
+
+.card-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.card {
+    background-color: #FFFEFA;
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+    width: 364px;
+    /* height: 372px; */
+    box-shadow: 0 4px 4px #00000025;
+}
+
+.card * {
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.card p {
+    font-size: 16px;
+    font-weight: Medium;
+    color: #0D1321;
+}
+
+.card a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0D1321;
+}
+
+.projcet-card {
+    padding: 48px;
+    background-color: #ffffff;
+    border: 1px solid #872BFF;
+    border-radius: 20px;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.project-image img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.project-content h3 {
+    font-size: 32px;
+}
+
+.project-content p {
+    color: #0b0b0b;
+}
+
+.project-content * {
+    /* margin-bottom: 20px; */
+    margin: 20px 0px;
+}
+
+.company-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.brand {
+    padding: 40px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 16px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* common class end */
+#hero {
+    background: url(assets/Hero-bg.png);
+    padding-top: 100px;
+    margin-bottom: 150px;
+    background-size: 500px;
+}
+
+#hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 87.5%;
+    margin: 0 auto;
+    padding-right: 20px;
+}
+
+#hero-content {
+    padding-bottom: 100px;
+}
+
+#hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+#hero-content h1 span {
+    color: #872BFF;
+}
+
+#hero-content p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #8A8A8A;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+#hero-image img {
+    width: 540px;
+    height: 621px;
+    vertical-align: middle;
+    filter: drop-shadow(0 4px 20px rgba(65, 158, 245, 0.922));
+    /* /* margin-bottom: 150px; */
+}
+
+#skill {
+    margin-bottom: 150px;
+}
+
+#heading {
+    margin-bottom: 60px;
+    text-align: center
+}
+
+#heading h4 {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #6A14DA;
+    margin-bottom: 20px;
+}
+
+#heading h2 {
+    font-size: 44px;
+    font-weight: bold;
+}
+
+#project {
+    margin-bottom: 150px;
+}
+
+#exprience {
+    margin-bottom: 150px;
+}
+
+.btn-container {
+    text-align: center;
+    padding: 60px 0px;
+}
+
+/* ! Responsive */
+/** laptop device 1025-1200px  */
+@media screen and (max-width:1200px) {
+    #hero-content h1 {
+        font-size: 40px;
+    }
+
+    #hero-content p {
+        font-size: 16px;
+    }
+}
+
+/** talet device 769-1024px  */
+@media screen and (max-width:1024px) {
+
+    #hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #hero-content {
+        padding-bottom: 20px;
+    }
+
+    #hero-image {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #hero-content h1 {
+        font-size: 36px;
+    }
+}
+
+/**android device landscape 569-768px */
+@media screen and (max-width:768px) {
+
+    #hero-content h1 {
+        font-size: 32px;
+    }
+
+    #hero-content p {
+        font-size: 15px;
+        line-height: 26px;
+    }
+
+    .hero-btn {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .btn {
+        margin-right: 0;
+        width: 70%;
+    }
+}
+
+
+/** adnroid devic potrait 320px   */
+@media screen and (max-width:568px) {
+
+    #hero {
+        padding-top: 60px;
+        margin-bottom: 100px;
+    }
+
+    #hero-container {
+        gap: 20px;
+    }
+
+    #hero-content h1 {
+        font-size: 28px;
+    }
+
+    #hero-content p {
+        font-size: 14px;
+    }
+
+    #hero-image {
+        width: 100%;
+    }
+}
